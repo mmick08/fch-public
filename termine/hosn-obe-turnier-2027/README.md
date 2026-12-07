@@ -5,6 +5,6 @@
 | Kalendereintrag (.ics) | https://mmick08.github.io/fch-public/termine/hosn-obe-turnier-2027/hosn-obe-turnier-2027.ics |
 | Logo | https://mmick08.github.io/fch-public/termine/hosn-obe-turnier-2027/logo.png |
 | Newsletter (HTML) | https://mmick08.github.io/fch-public/termine/hosn-obe-turnier-2027/newsletter.html |
-| Button-Icons | https://mmick08.github.io/fch-public/termine/hosn-obe-turnier-2027/icon-google.png, https://mmick08.github.io/fch-public/termine/hosn-obe-turnier-2027/icon-apple.png |
+| Button-Icons | https://mmick08.github.io/fch-public/termine/hosn-obe-turnier-2027/icon-google.png, https://mmick08.github.io/fch-public/termine/hosn-obe-turnier-2027/icon-kalender.png |
 
-Der Apple-Button im Newsletter verlinkt direkt auf die .ics-Datei (GitHub Pages liefert sie als `text/calendar` aus).
+Der Button „Kalenderdatei (.ics)“ im Newsletter verlinkt direkt auf die .ics-Datei (GitHub Pages liefert sie als `text/calendar` aus).
